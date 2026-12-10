@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://peteconomynews.co.kr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-1.jpg</image:loc>
+      <image:title>펫푸드 5년 새 67% 성장…시장은 큰데 기업은 법원행</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-2.jpg</image:loc>
+      <image:title>반려가구 591만·반려인 1,546만…최대 관심사는 ‘건강’</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-3.jpg</image:loc>
+      <image:title>펫보험, 국가가 지원하나…지자체 넘어 중앙정부 논의</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-4.jpg</image:loc>
+      <image:title>분변 한 통으로 장 건강…‘펫 홈케어’ 시장 열린다</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-5.jpg</image:loc>
+      <image:title>대형마트에서 새벽배송까지…펫푸드 유통 채널 재편</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-6.jpg</image:loc>
+      <image:title>펫산업에 몰리는 자본…‘성장’과 ‘수익’ 사이</image:title>
+    </image:image>
+  </url>
+</urlset>

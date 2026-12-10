@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+Sitemap: https://peteconomynews.co.kr/sitemap.xml
