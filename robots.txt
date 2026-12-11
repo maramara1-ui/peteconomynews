@@ -8,3 +8,5 @@ User-agent: Daumoa
 Allow: /
 
 Sitemap: https://peteconomynews.co.kr/sitemap.xml
+
+#DaumWebMasterTool:b744ee0850b548698a49a342fffc607edc6e8b14dac67fa7652248e656d52246
