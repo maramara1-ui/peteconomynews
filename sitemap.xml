@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://peteconomynews.co.kr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-8.jpg</image:loc>
+      <image:title>‘옆 병원은 얼마일까’…동물병원 진료비, 병원별 공개 초읽기</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://peteconomynews.co.kr/images/pet-7.jpg</image:loc>
       <image:title>반려가구 시대의 브랜드 신뢰…원료 표시와 장부를 함께 보는 이유</image:title>
