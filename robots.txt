@@ -9,4 +9,4 @@ Allow: /
 
 Sitemap: https://peteconomynews.co.kr/sitemap.xml
 
-#DaumWebMasterTool:b744ee0850b548698a49a342fffc607edc6e8b14dac67fa7652248e656d52246
+#DaumWebMasterTool:b744ee0850b548698a49a342fffc607edc6e8b14dac67fa7652248e656d52246:uEwY9d4V/BGPkzpGIDivrQ==
