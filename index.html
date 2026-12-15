@@ -363,6 +363,20 @@
   else fill();
 })();
 </script>
+<style>/* ── 전체 기사 목록 (1면 하단) ─────────────────────── */
+  .allnews { padding: 26px 0 34px; margin-top: 26px; border-top: 1px solid var(--line); }
+  .allnews h2 { font-family: var(--head); font-size: 20px; margin: 0 0 4px; letter-spacing: -.02em; }
+  .allnews .an-sub { font-size: 12.5px; color: var(--muted); margin: 0 0 12px; }
+  .allnews h3 { font-size: 11.5px; letter-spacing: .12em; color: var(--accent);
+                font-weight: 800; margin: 18px 0 4px; text-transform: uppercase; }
+  .allnews ul { list-style: none; margin: 0; padding: 0; }
+  @media (min-width: 760px) { .allnews ul { columns: 2; column-gap: 32px; } }
+  .allnews li { border-bottom: 1px solid var(--line); padding: 8px 0; font-size: 14px;
+                line-height: 1.5; break-inside: avoid; }
+  .allnews li a { display: block; }
+  .allnews li a:hover { color: var(--accent); }
+  .allnews li .d { color: var(--muted); font-size: 11.5px; margin-left: 6px; white-space: nowrap; }
+</style>
 </head>
 <body class="">
 
@@ -395,7 +409,7 @@
 
 <main>
   <section id="front">
-    <a class="art cover" href="#pet-14" data-open="pet-14"><img src="images/pet-14.jpg" alt="동물용 신약 심사 120일 줄인다…검역본부, 전문심사관 15명 채용"><div class="grad"></div><div class="cap"><div class="wrap"><span class="kk"><i></i>COVER &nbsp;·&nbsp; 펫헬스</span><h2>동물용 신약 심사 120일 줄인다…검역본부, 전문심사관 15명 채용</h2><p class="deck">농림축산검역본부가 동물용 의약품 인허가 심사기간을 120일 단축하기 위해 전문심사관 15명을 공개 채용한다. 30년 동결됐던 인허가 수수료를 올려 재원을 마련했고, 품목허가 수수료는 신약 623만 원, 복제약 21만 원으로 차등화된다.</p><span class="by">글 한상조 기자 · 사진 반려동물경제신문 편집국</span></div></div></a>
+    <a class="art cover" href="articles/pet-14.html" data-open="pet-14"><img src="images/pet-14.jpg" alt="동물용 신약 심사 120일 줄인다…검역본부, 전문심사관 15명 채용"><div class="grad"></div><div class="cap"><div class="wrap"><span class="kk"><i></i>COVER &nbsp;·&nbsp; 펫헬스</span><h2>동물용 신약 심사 120일 줄인다…검역본부, 전문심사관 15명 채용</h2><p class="deck">농림축산검역본부가 동물용 의약품 인허가 심사기간을 120일 단축하기 위해 전문심사관 15명을 공개 채용한다. 30년 동결됐던 인허가 수수료를 올려 재원을 마련했고, 품목허가 수수료는 신약 623만 원, 복제약 21만 원으로 차등화된다.</p><span class="by">글 한상조 기자 · 사진 반려동물경제신문 편집국</span></div></div></a>
 
     <div class="mag wrap">
       <div class="mag-head">
@@ -403,11 +417,11 @@
         <span>반려동물 산업과 삶 · <span data-issue>제2호</span> 11편</span>
       </div>
       <div class="mgrid">
-<a class="art mcard" href="#pet-10" data-open="pet-10"><div class="ph"><img src="images/pet-10.jpg" alt="동물미용업소 1만1,120곳…‘출장 미용’ 길 열린다"></div><span class="kk">펫산업</span><h3>동물미용업소 1만1,120곳…‘출장 미용’ 길 열린다</h3><p>국내 동물미용업소가 3년 새 32.3% 늘어 1만1,000곳을 넘었다. 정부는 방문이 어려운 보호자와 이동에 민감한 반려동물을 위해 등록 미용업자의 출장 영업을 허용하는 시행규칙 개정을 추진한다.</p><span class="by">한상조 기자 · 12.13 08:20</span></a>
-<a class="art mcard" href="#pet-9" data-open="pet-9"><div class="ph"><img src="images/pet-9.jpg" alt="사료에서 영양제로…펫푸드, 2028년 ‘완전사료’ 표시제가 가른다"></div><span class="kk">펫푸드</span><h3>사료에서 영양제로…펫푸드, 2028년 ‘완전사료’ 표시제가 가른다</h3><p>펫푸드 업계가 관절·피부·장 건강 등 기능성 제품으로 경쟁축을 옮기고 있다. 2028년 9월부터 국내 영양표준을 충족한 제품만 &#x27;반려동물완전사료&#x27;로 표시할 수 있어, 라벨과 근거가 선택 기준이 된다.</p><span class="by">한상조 기자 · 12.12 08:40</span></a><a class="art mcard" href="#pet-8" data-open="pet-8"><div class="ph"><img src="images/pet-8.jpg" alt="‘옆 병원은 얼마일까’…동물병원 진료비, 병원별 공개 초읽기"></div><span class="kk">펫헬스</span><h3>‘옆 병원은 얼마일까’…동물병원 진료비, 병원별 공개 초읽기</h3><p>농식품부가 동물병원 진료비를 병원별로 공개하는 제도를 추진한다. 대한수의사회가 조사 참여로 방향을 바꾸면서 2027년 2월까지 조사가 마무리될 전망이다.</p><span class="by">한상조 기자 · 12.11 09:40</span></a><a class="art mcard" href="#pet-7" data-open="pet-7"><div class="ph"><img src="images/pet-7.jpg" alt="반려가구 시대의 브랜드 신뢰…원료 표시와 장부를 함께 보는 이유"></div><span class="kk">유통·브랜드</span><h3>반려가구 시대의 브랜드 신뢰…원료 표시와 장부를 함께 보는 이유</h3><p>펫푸드와 펫브랜드의 경쟁력이 원료 이력과 표시, 기업의 회계 투명성까지 포함하는 방향으로 바뀌고 있다. 식품기업 칠갑농산의 표창 사례에서 읽은 시사점.</p><span class="by">한상조 기자 · 12.10 10:25</span></a>
-<a class="art mcard" href="#pet-1" data-open="pet-1"><div class="ph"><img src="images/pet-1.jpg" alt="펫푸드 5년 새 67% 성장…시장은 큰데 기업은 법원행"></div><span class="kk">펫푸드</span><h3>펫푸드 5년 새 67% 성장…시장은 큰데 기업은 법원행</h3><p>국내 펫푸드 시장은 5년 만에 67.4% 커졌지만, 관련 기업의 회생·파산이 잇따르고 있다. 시장 성장과 개별 기업의 수익성은 별개라는 지적이 나온다.</p><span class="by">한상조 기자 · 12.10 09:30</span></a>
-<a class="art mcard" href="#pet-2" data-open="pet-2"><div class="ph"><img src="images/pet-2.jpg" alt="반려가구 591만·반려인 1,546만…최대 관심사는 ‘건강’"></div><span class="kk">펫헬스</span><h3>반려가구 591만·반려인 1,546만…최대 관심사는 ‘건강’</h3><p>국내 반려가구는 591만, 반려인은 1,546만 명으로 추산된다. 이들의 최대 관심사는 건강관리(55.2%)로, 사후 치료에서 일상 예방으로 관리의 무게중심이 옮겨가고 있다.</p><span class="by">한상조 기자 · 12.10 09:05</span></a>
-<a class="art mcard" href="#pet-3" data-open="pet-3"><div class="ph"><img src="images/pet-3.jpg" alt="펫보험, 국가가 지원하나…지자체 넘어 중앙정부 논의"></div><span class="kk">펫보험</span><h3>펫보험, 국가가 지원하나…지자체 넘어 중앙정부 논의</h3><p>정부와 지방자치단체가 보험료 일부를 분담하는 반려동물 의료비 지원 방안이 국회에서 논의되고 있다. 진료비 표준화와 가입률 제고가 관건으로 꼽힌다.</p><span class="by">한상조 기자 · 12.10 08:45</span></a>
+<a class="art mcard" href="articles/pet-10.html" data-open="pet-10"><div class="ph"><img src="images/pet-10.jpg" alt="동물미용업소 1만1,120곳…‘출장 미용’ 길 열린다"></div><span class="kk">펫산업</span><h3>동물미용업소 1만1,120곳…‘출장 미용’ 길 열린다</h3><p>국내 동물미용업소가 3년 새 32.3% 늘어 1만1,000곳을 넘었다. 정부는 방문이 어려운 보호자와 이동에 민감한 반려동물을 위해 등록 미용업자의 출장 영업을 허용하는 시행규칙 개정을 추진한다.</p><span class="by">한상조 기자 · 12.13 08:20</span></a>
+<a class="art mcard" href="articles/pet-9.html" data-open="pet-9"><div class="ph"><img src="images/pet-9.jpg" alt="사료에서 영양제로…펫푸드, 2028년 ‘완전사료’ 표시제가 가른다"></div><span class="kk">펫푸드</span><h3>사료에서 영양제로…펫푸드, 2028년 ‘완전사료’ 표시제가 가른다</h3><p>펫푸드 업계가 관절·피부·장 건강 등 기능성 제품으로 경쟁축을 옮기고 있다. 2028년 9월부터 국내 영양표준을 충족한 제품만 &#x27;반려동물완전사료&#x27;로 표시할 수 있어, 라벨과 근거가 선택 기준이 된다.</p><span class="by">한상조 기자 · 12.12 08:40</span></a><a class="art mcard" href="articles/pet-8.html" data-open="pet-8"><div class="ph"><img src="images/pet-8.jpg" alt="‘옆 병원은 얼마일까’…동물병원 진료비, 병원별 공개 초읽기"></div><span class="kk">펫헬스</span><h3>‘옆 병원은 얼마일까’…동물병원 진료비, 병원별 공개 초읽기</h3><p>농식품부가 동물병원 진료비를 병원별로 공개하는 제도를 추진한다. 대한수의사회가 조사 참여로 방향을 바꾸면서 2027년 2월까지 조사가 마무리될 전망이다.</p><span class="by">한상조 기자 · 12.11 09:40</span></a><a class="art mcard" href="articles/pet-7.html" data-open="pet-7"><div class="ph"><img src="images/pet-7.jpg" alt="반려가구 시대의 브랜드 신뢰…원료 표시와 장부를 함께 보는 이유"></div><span class="kk">유통·브랜드</span><h3>반려가구 시대의 브랜드 신뢰…원료 표시와 장부를 함께 보는 이유</h3><p>펫푸드와 펫브랜드의 경쟁력이 원료 이력과 표시, 기업의 회계 투명성까지 포함하는 방향으로 바뀌고 있다. 식품기업 칠갑농산의 표창 사례에서 읽은 시사점.</p><span class="by">한상조 기자 · 12.10 10:25</span></a>
+<a class="art mcard" href="articles/pet-1.html" data-open="pet-1"><div class="ph"><img src="images/pet-1.jpg" alt="펫푸드 5년 새 67% 성장…시장은 큰데 기업은 법원행"></div><span class="kk">펫푸드</span><h3>펫푸드 5년 새 67% 성장…시장은 큰데 기업은 법원행</h3><p>국내 펫푸드 시장은 5년 만에 67.4% 커졌지만, 관련 기업의 회생·파산이 잇따르고 있다. 시장 성장과 개별 기업의 수익성은 별개라는 지적이 나온다.</p><span class="by">한상조 기자 · 12.10 09:30</span></a>
+<a class="art mcard" href="articles/pet-2.html" data-open="pet-2"><div class="ph"><img src="images/pet-2.jpg" alt="반려가구 591만·반려인 1,546만…최대 관심사는 ‘건강’"></div><span class="kk">펫헬스</span><h3>반려가구 591만·반려인 1,546만…최대 관심사는 ‘건강’</h3><p>국내 반려가구는 591만, 반려인은 1,546만 명으로 추산된다. 이들의 최대 관심사는 건강관리(55.2%)로, 사후 치료에서 일상 예방으로 관리의 무게중심이 옮겨가고 있다.</p><span class="by">한상조 기자 · 12.10 09:05</span></a>
+<a class="art mcard" href="articles/pet-3.html" data-open="pet-3"><div class="ph"><img src="images/pet-3.jpg" alt="펫보험, 국가가 지원하나…지자체 넘어 중앙정부 논의"></div><span class="kk">펫보험</span><h3>펫보험, 국가가 지원하나…지자체 넘어 중앙정부 논의</h3><p>정부와 지방자치단체가 보험료 일부를 분담하는 반려동물 의료비 지원 방안이 국회에서 논의되고 있다. 진료비 표준화와 가입률 제고가 관건으로 꼽힌다.</p><span class="by">한상조 기자 · 12.10 08:45</span></a>
 
 
         <div class="mnote">
@@ -448,6 +462,45 @@
   <button type="submit">편지 보내기</button>
   <div class="tip-msg"></div>
 </form>
+  </div>
+</section>
+
+<section class="allnews" id="all-articles">
+  <div class="wrap">
+    <h2>전체 기사 목록</h2>
+    <p class="an-sub">14건 · 기사 제목을 누르면 기사 원문 페이지로 이동합니다.</p>
+    <h3>펫헬스</h3>
+    <ul>
+      <li><a href="articles/pet-14.html">동물용 신약 심사 120일 줄인다…검역본부, 전문심사관 15명 채용<span class="d">12.15</span></a></li>
+      <li><a href="articles/pet-8.html">‘옆 병원은 얼마일까’…동물병원 진료비, 병원별 공개 초읽기<span class="d">12.11</span></a></li>
+      <li><a href="articles/pet-2.html">반려가구 591만·반려인 1,546만…최대 관심사는 ‘건강’<span class="d">12.10</span></a></li>
+      <li><a href="articles/pet-4.html">분변 한 통으로 장 건강…‘펫 홈케어’ 시장 열린다<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>펫산업</h3>
+    <ul>
+      <li><a href="articles/pet-13.html">집 비운 사이 발 핥고 귀 긁으면…펫캠 AI, 병명 단서를 기록한다<span class="d">12.15</span></a></li>
+      <li><a href="articles/pet-10.html">동물미용업소 1만1,120곳…‘출장 미용’ 길 열린다<span class="d">12.13</span></a></li>
+      <li><a href="articles/pet-6.html">펫산업에 몰리는 자본…‘성장’과 ‘수익’ 사이<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>반려생활</h3>
+    <ul>
+      <li><a href="articles/pet-12.html">라이브 방송서 &#x27;전국 당일 분양&#x27;…법이 막는 온라인 반려동물 판매<span class="d">12.14</span></a></li>
+      <li><a href="articles/pet-11.html">빛 축제, 반려견과 가려면…광화문광장은 되고 청계천은 안 된다<span class="d">12.13</span></a></li>
+    </ul>
+    <h3>펫푸드</h3>
+    <ul>
+      <li><a href="articles/pet-9.html">사료에서 영양제로…펫푸드, 2028년 ‘완전사료’ 표시제가 가른다<span class="d">12.12</span></a></li>
+      <li><a href="articles/pet-1.html">펫푸드 5년 새 67% 성장…시장은 큰데 기업은 법원행<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>유통·브랜드</h3>
+    <ul>
+      <li><a href="articles/pet-7.html">반려가구 시대의 브랜드 신뢰…원료 표시와 장부를 함께 보는 이유<span class="d">12.10</span></a></li>
+      <li><a href="articles/pet-5.html">대형마트에서 새벽배송까지…펫푸드 유통 채널 재편<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>펫보험</h3>
+    <ul>
+      <li><a href="articles/pet-3.html">펫보험, 국가가 지원하나…지자체 넘어 중앙정부 논의<span class="d">12.10</span></a></li>
+    </ul>
   </div>
 </section>
 
@@ -567,7 +620,7 @@ function paintSection(cat) {
   document.getElementById("sec-count").textContent =
     list.length + (list.length === 1 ? " ARTICLE" : " ARTICLES");
   grid.innerHTML = list.map(a => (
-    '<a class="si art" href="#' + esc(a.id) + '" data-open="' + esc(a.id) + '">' +
+    '<a class="si art" href="articles/' + esc(a.id) + '.html" data-open="' + esc(a.id) + '">' +
       '<img src="' + esc(a.img) + '" alt="' + esc(a.title) + '">' +
       '<div><h3>' + esc(a.title) + '</h3><p>' + esc(a.summary) + '</p>' +
       '<span class="meta"><span class="by">' + esc(a.author) + '</span>' +
