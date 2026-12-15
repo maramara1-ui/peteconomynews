@@ -56,6 +56,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://peteconomynews.co.kr/articles/pet-15.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-15.jpg</image:loc>
+      <image:title>펫푸드 원료값·인증 비용…반려동물 중소기업이 보는 중기 회장 선거</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://peteconomynews.co.kr/articles/pet-14.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
