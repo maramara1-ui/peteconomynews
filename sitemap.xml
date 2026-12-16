@@ -56,6 +56,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://peteconomynews.co.kr/articles/pet-19.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-19.jpg</image:loc>
+      <image:title>매장에서 반려견 음료 바로 조리한다…디어테일, 사료 즉석조리 실증특례</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://peteconomynews.co.kr/articles/pet-18.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
