@@ -56,6 +56,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://peteconomynews.co.kr/articles/pet-20.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-20.jpg</image:loc>
+      <image:title>알레르기 잡고 식감 살린 펫푸드…펫프레시, 美·대만 시장 뚫는다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://peteconomynews.co.kr/articles/pet-19.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
