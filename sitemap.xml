@@ -56,6 +56,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://peteconomynews.co.kr/articles/pet-26.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-26.jpg</image:loc>
+      <image:title>국산 콩 39% 넣은 반려견 사료, 단백질 소화율 82.4%…식물성 단백질원 가능성</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://peteconomynews.co.kr/articles/pet-25.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
