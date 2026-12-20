@@ -56,6 +56,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://peteconomynews.co.kr/articles/pet-31.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-31.jpg</image:loc>
+      <image:title>동물병원 AI 음성 진료기록 &apos;위보이스&apos; 230곳…진료실에 들어온 AI</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://peteconomynews.co.kr/articles/pet-30.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
