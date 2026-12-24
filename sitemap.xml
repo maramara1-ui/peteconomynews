@@ -56,6 +56,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://peteconomynews.co.kr/articles/pet-42.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-42.jpg</image:loc>
+      <image:title>찾아가는 펫 검진 ‘펫팅’·동물병원 비교 ‘마이펫플러스’ 맞손…검진에서 진료·임상시험까지</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://peteconomynews.co.kr/articles/pet-41.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
