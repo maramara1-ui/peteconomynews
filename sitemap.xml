@@ -56,6 +56,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://peteconomynews.co.kr/articles/pet-50.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-50.jpg</image:loc>
+      <image:title>K펫푸드 수출 1억6,050만 달러 제자리…정부 5억 달러 목표에 빨간불</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://peteconomynews.co.kr/articles/pet-49.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
