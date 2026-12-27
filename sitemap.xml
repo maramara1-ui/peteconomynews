@@ -56,6 +56,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://peteconomynews.co.kr/articles/pet-52.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-52.jpg</image:loc>
+      <image:title>동물병원 5년 생존율 83.8%…2027년 250곳 개업·130곳 폐업 전망</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://peteconomynews.co.kr/articles/pet-51.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
