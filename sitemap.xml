@@ -56,6 +56,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://peteconomynews.co.kr/articles/pet-66.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://peteconomynews.co.kr/images/pet-66.jpg</image:loc>
+      <image:title>강남구, 오늘부터 QR로 동물등록…동물병원 79곳서 시행, 처리 51일→4일</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://peteconomynews.co.kr/articles/pet-65.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
